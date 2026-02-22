@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cricket Equipment Online Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+            background-color: #f4f6f9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('groung.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-weight: bold;
+        }
+
+        h2 {
+            font-weight: bold;
+        }
+
+        /* Products Background */
+        #products {
+            background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .btn-primary {
+            background-color: #ff5722;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #e64a19;
+        }
+
+        /* Contact Section Background */
+        #contact {
+            background-image: url('images/contact-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            color: white;
+        }
+
+        #contact .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        #contact::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        #contact {
+    background-image: url('contact us.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🏏 CricketStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div>
+            <h1 class="display-4">Premium Cricket Bats, Balls & Kits</h1>
+            <p>Shop High Quality Cricket Equipment Online</p>
+            <a href="#products" class="btn btn-primary btn-lg mt-3">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Products</h2>
+            <div class="row g-4">
+
+                <!-- Product 1 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="mrf.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">MRF Cricket Bat</h5>
+                            <p class="card-text">High-quality professional bat.</p>
+                            <h6>₹2,999</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="redball.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Red Leather Ball</h5>
+                            <p class="card-text">Match-quality leather cricket ball.</p>
+                            <h6>₹799</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="kit.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Cricket Full Kit</h5>
+                            <p class="card-text">Bat, pads, gloves & helmet set.</p>
+                            <h6>₹9,999</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="CEAT.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">CEAT Plastic Bat</h5>
+                            <p class="card-text">Durable hard plastic bat.</p>
+                            <h6>₹2,100</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="whiteball.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">White Leather Ball</h5>
+                            <p class="card-text">Premium white leather ball.</p>
+                            <h6>₹799</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="jersey.jpg" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">India Jersey</h5>
+                            <p class="card-text">Official style cricket jersey.</p>
+                            <h6>₹5,999</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Your Name">
+                        <input type="email" class="form-control mb-3" placeholder="Your Email">
+                        <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                        <button class="btn btn-success w-100">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 CricketStore | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
